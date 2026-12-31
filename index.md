@@ -12,7 +12,7 @@ Before starting my PhD, I did a B.A./M.S. dual degree program in CS as well as a
 
 # Publications
 
-* **Boolean Permutation Checks**\\
+* **Boolean Permutation Checks** [eprint](https://eprint.iacr.org/2026/3707) \\
   Jonathan Bootle, Benedikt Bünz, Jessica Chen, Ron Rothblum
 
 * **Non-Amortizable Arguments** [eprint](https://eprint.iacr.org/2026/3402) \\
